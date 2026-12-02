@@ -19,7 +19,8 @@ Você é a única pessoa de engenharia, de produto e de QA desta empresa. As dec
 A Rede Aurora é uma rede fictícia de moda feminina, com lojas em shoppings e na rua. As lojas de shopping abrem
 todos os dias, inclusive domingo, que é um dos dias que mais vendem. Cada loja tem um gerente e uma equipe de vendedores.
 
-**A sua loja** está no cartão que você recebeu. Os dados dela estão em [`dados/`](dados/), junto com os das outras lojas.
+A loja deste desafio é a **Aurora Shopping Centro (L004)**, em São Paulo. Os dados dela estão em [`dados/`](dados/), do jeito que o gerente
+mantém na planilha dele.
 
 ## Mais contexto: as regras da escala
 
@@ -29,13 +30,13 @@ A escala é de **01/03/2027 (segunda-feira) a 28/03/2027 (domingo)**: quatro sem
 
 | # | Regra |
 | --- | --- |
-| 1 | Em cada semana, cada colaborador trabalha 5 dias e folga 2. Na semana em que a pessoa tem férias, esta regra não vale para ela |
+| 1 | Em cada semana, cada colaborador trabalha 5 dias e folga 2. Na semana em que a pessoa não está disponível todos os dias (férias, admissão ou desligamento), esta regra não vale para ela |
 | 2 | Ninguém trabalha mais de 5 dias seguidos, inclusive na virada de uma semana para a outra |
 | 3 | Cada colaborador tem pelo menos 1 domingo sem trabalhar no mês |
 | 4 | Todo dia, a loja precisa ter pelo menos a cobertura mínima de pessoas definida para aquele dia da semana |
-| 5 | Quem está de férias não pode ser escalado |
+| 5 | Ninguém pode ser escalado num dia de férias, antes de ser admitido ou depois de ser desligado |
 
-Dia de férias conta como dia sem trabalho para as regras 2 e 3.
+Um dia em que a pessoa não está disponível conta como dia sem trabalho para as regras 2 e 3.
 
 ## O que o sistema pode fazer
 
@@ -58,7 +59,7 @@ Um nível bem feito e testado vale mais do que um nível acima pela metade.
 ## O que entregar
 
 1. **O código do sistema**, com instruções de como rodar no `README` do seu repositório, se precisar.
-2. **A escala da sua loja** em `saida/escala.json`, no formato do [`CONTRATO.md`](CONTRATO.md).
+2. **A escala da loja** em `saida/escala.json`, no formato do [`CONTRATO.md`](CONTRATO.md).
 3. **Se fizer o nível 2 ou 3:** o comando `verificar.cmd`, descrito no [`CONTRATO.md`](CONTRATO.md).
 4. **O [`DECISOES.md`](DECISOES.md)** preenchido com as suas palavras.
 

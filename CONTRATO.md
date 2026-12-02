@@ -55,6 +55,6 @@ Os tipos de ponto de atenção das regras do briefing:
 | `dias_seguidos` | 2 | O 6º dia seguido de trabalho. Um item por sequência | Quem |
 | `domingo_no_mes` | 3 | `null` | Quem |
 | `cobertura_minima` | 4 | O dia abaixo da cobertura | `null` |
-| `ferias` | 5 | O dia em que a pessoa foi escalada nas férias | Quem |
+| `indisponivel` | 5 | O dia em que a pessoa foi escalada sem poder trabalhar | Quem |
 
 Se o seu sistema tiver regras além destas, use um `tipo` novo com um nome claro.
