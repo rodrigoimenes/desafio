@@ -1,0 +1,6 @@
+loja_id,nome,cidade,uf,tipo,gerente_loja,abre_domingo
+L002,Aurora Shopping Vila Nova,São Paulo,SP,shopping,Paulo Mendes,sim
+L003,Aurora Shopping Bela Vista,São Paulo,SP,shopping,Larissa Ribeiro,sim
+L004,Aurora Shopping Centro,São Paulo,SP,shopping,Diego Furtado,sim
+L015,Aurora Shopping Aeroporto,São Paulo,SP,shopping,Wesley Moura,sim
+L020,Aurora Shopping Lagoa,São Paulo,SP,shopping,Thaís Farias,sim

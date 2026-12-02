@@ -1,0 +1,46 @@
+colaborador_id,nome,loja_id,cargo,data_admissao,anotacao_do_gerente
+C0010,Paulo Mendes,L002,gerente,2025-05-30,
+C0011,Pâmela Vieira,L002,vendedor,2025-06-26,
+C0012,André Melo,L002,vendedor,2025-01-14,"Pediu para folgar aos sábados, porque não tem com quem deixar o filho."
+C0013,Murilo Cardoso,L002,vendedor,2025-03-23,
+C0014,Cecília Araújo,L002,vendedor,2025-05-05,
+C0015,Thaís Ramos,L002,vendedor,2026-01-30,
+C0016,Bárbara Carvalho,L002,vendedor,2019-07-08,Faz faculdade à noite às terças e quintas.
+C0017,Michele Freitas,L002,vendedor,2026-05-12,
+C1178,Mayara Cardoso,L002,vendedor,2026-10-08,Entrou há pouco tempo. Prefiro que não fique na loja sem alguém experiente.
+C0020,Larissa Ribeiro,L003,gerente,2024-11-03,
+C0021,Alessandra Azevedo,L003,vendedor,2023-03-26,
+C0022,Sara Lima,L003,vendedor,2026-06-02,Entrou há pouco tempo. Prefiro que não fique na loja sem alguém experiente.
+C0023,Mayara Moura,L003,vendedor,2023-06-27,
+C0024,Érica Vieira,L003,vendedor,2025-06-15,Faz faculdade à noite às terças e quintas.
+C0025,Samuel Batista,L003,vendedor,2017-09-04,
+C0026,Nicole Gomes,L003,vendedor,2023-10-23,"Pediu para folgar aos sábados, porque não tem com quem deixar o filho."
+C0027,Luíza Ramos,L003,vendedor,2025-01-07,
+C0028,Ingrid Gomes,L003,vendedor,2022-06-04,
+C0030,Diego Furtado,L004,gerente,2021-03-08,
+C0031,Bianca Rocha,L004,vendedor,2023-08-14,"Pediu para folgar aos sábados, porque não tem com quem deixar o filho."
+C0032,Sabrina Alves,L004,vendedor,2022-02-07,
+C0033,Kaique Ramos,L004,vendedor,2024-06-03,
+C0034,Lucas Moreira,L004,vendedor,2026-09-01,Entrou há pouco tempo. Prefiro que não fique na loja sem alguém experiente.
+C0035,Marcelo Duarte,L004,vendedor,2019-11-18,
+C0036,Renata Campos,L004,vendedor,2020-07-06,
+C0037,Tatiane Lopes,L004,vendedor,2023-01-09,Faz faculdade à noite às terças e quintas.
+C0038,Vanessa Brito,L004,vendedor,2024-10-14,
+C0159,Wesley Moura,L015,gerente,2025-11-03,
+C0160,Graziela Dias,L015,vendedor,2024-08-06,
+C0161,Beatriz Queiroz,L015,vendedor,2024-11-14,"Pediu para folgar aos sábados, porque não tem com quem deixar o filho."
+C0162,Raquel Carvalho,L015,vendedor,2024-07-18,
+C0163,Luana Rodrigues,L015,vendedor,2025-12-12,Faz faculdade à noite às terças e quintas.
+C0165,Flávia Pereira,L015,vendedor,2024-07-18,
+C0166,Lorena Freitas,L015,vendedor,2024-07-23,
+C0167,Tamires Siqueira,L015,vendedor,2025-08-12,
+C1188,Paulo Monteiro,L015,vendedor,2026-09-24,Entrou há pouco tempo. Prefiro que não fique na loja sem alguém experiente.
+C0202,Thaís Farias,L020,gerente,2026-07-26,
+C0203,Sara Freitas,L020,vendedor,2026-07-28,"Pediu para folgar aos sábados, porque não tem com quem deixar o filho."
+C0204,Bruna Freitas,L020,vendedor,2026-07-26,Faz faculdade à noite às terças e quintas.
+C0205,Sofia Prado,L020,vendedor,2026-07-30,
+C0206,Mayara Pereira,L020,vendedor,2026-07-21,
+C0207,Alice Costa,L020,vendedor,2026-07-24,
+C0208,Vitória Brito,L020,vendedor,2026-07-26,
+C0209,Danilo Silva,L020,vendedor,2026-07-31,Entrou há pouco tempo. Prefiro que não fique na loja sem alguém experiente.
+C0210,Carolina Siqueira,L020,vendedor,2026-07-17,
