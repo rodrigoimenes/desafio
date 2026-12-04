@@ -1,8 +1,8 @@
 ---
 name: terminar
-description: Encerra a prova do Bloco 3. Registra as anotações finais do candidato no DECISOES.md, para os processos abertos, faz o commit final, envia tudo para o GitHub e confere se chegou, remove o login do GitHub deste notebook e fecha o Claude Code. Só roda quando o próprio candidato digita /terminar.
+description: Encerra a prova do Bloco 3. Registra as anotações finais do candidato no DECISOES.md, para os processos abertos, faz o commit final, envia tudo para o GitHub e confere se chegou, remove o login do GitHub nos notebooks da empresa e fecha o Claude Code. Só roda quando o próprio candidato digita /terminar.
 disable-model-invocation: true
-allowed-tools: Bash(powershell -NoProfile -ExecutionPolicy Bypass -File .claude/skills/terminar/terminar.ps1)
+allowed-tools: Bash(powershell -NoProfile -ExecutionPolicy Bypass -File .claude/skills/terminar/terminar.ps1) Bash(bash .claude/skills/terminar/terminar.sh)
 ---
 
 # Terminar a prova
@@ -47,10 +47,18 @@ Se você iniciou servidores, watchers ou outros processos em segundo plano nesta
 
 ## 3. Envie e feche
 
-Na raiz do repositório, rode uma única vez:
+Na raiz do repositório, rode uma única vez o comando do sistema deste notebook.
+
+No Windows:
 
 ```bash
 powershell -NoProfile -ExecutionPolicy Bypass -File .claude/skills/terminar/terminar.ps1
+```
+
+No macOS ou no Linux:
+
+```bash
+bash .claude/skills/terminar/terminar.sh
 ```
 
 Mostre ao candidato a saída do script, sem resumir.

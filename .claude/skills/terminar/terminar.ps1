@@ -101,21 +101,26 @@ if ($Teste) {
     exit 0
 }
 
-# 4. Remove o login do GitHub deste notebook
-# Token gravado no endereço do remoto (https://usuario:token@github.com/...)
-if ($url -match '^https://[^/@]+@') {
-    git remote set-url origin ($url -replace '^https://[^/@]+@', 'https://')
+# 4. Remove o login do GitHub, só nos notebooks da empresa (os que têm a configuração gerenciada instalada).
+#    No notebook do próprio candidato, o login dele continua.
+if (Test-Path -LiteralPath 'C:\Program Files\ClaudeCode\managed-settings.json') {
+    # Token gravado no endereço do remoto (https://usuario:token@github.com/...)
+    if ($url -match '^https://[^/@]+@') {
+        git remote set-url origin ($url -replace '^https://[^/@]+@', 'https://')
+    }
+    # Credencial guardada pelo Git Credential Manager
+    "protocol=https`nhost=github.com`n" | git credential reject 2>$null
+    # Sobras no Gerenciador de Credenciais do Windows
+    $destinos = cmdkey /list | Select-String -Pattern '(?:target=|:\s+)(\S*github\S*)' | ForEach-Object { $_.Matches[0].Groups[1].Value }
+    foreach ($destino in ($destinos | Select-Object -Unique)) { cmdkey "/delete:$destino" | Out-Null }
+    # Login do GitHub CLI, se ele estiver instalado
+    if (Get-Command gh -ErrorAction SilentlyContinue) {
+        gh auth logout --hostname github.com 2>$null | Out-Null
+    }
+    Write-Output "Login do GitHub removido deste notebook."
+} else {
+    Write-Output "Notebook próprio: o seu login do GitHub foi mantido."
 }
-# Credencial guardada pelo Git Credential Manager
-"protocol=https`nhost=github.com`n" | git credential reject 2>$null
-# Sobras no Gerenciador de Credenciais do Windows
-$destinos = cmdkey /list | Select-String -Pattern '(?:target=|:\s+)(\S*github\S*)' | ForEach-Object { $_.Matches[0].Groups[1].Value }
-foreach ($destino in ($destinos | Select-Object -Unique)) { cmdkey "/delete:$destino" | Out-Null }
-# Login do GitHub CLI, se ele estiver instalado
-if (Get-Command gh -ErrorAction SilentlyContinue) {
-    gh auth logout --hostname github.com 2>$null | Out-Null
-}
-Write-Output "Login do GitHub removido deste notebook."
 
 # 5. Fecha o Claude Code: procura o processo do Claude acima deste script
 $alvo = $null
