@@ -21,7 +21,7 @@ Faça isto antes de o tempo começar a contar:
 - Não apague nem reescreva o histórico: nada de squash, de `--amend` em commit já enviado ou de `push --force`.
 - Use só os dados de `dados/`. São fictícios.
 - A tecnologia é livre, entre as que estão instaladas neste notebook.
-- Para encerrar, digite `/terminar` no Claude Code. Ele faz três perguntas, envia tudo para o GitHub e fecha a sessão.
+- Para encerrar, digite `/terminar` no Claude Code. Ele faz o commit final, envia tudo para o GitHub e confere se chegou.
 
 ## IA e prompts
 
