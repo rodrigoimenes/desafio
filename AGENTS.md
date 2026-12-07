@@ -1,6 +1,6 @@
 # Instruções para assistentes de IA
 
-Este repositório é de um participante do Programa de Estágio FullStore, que resolve sozinho um desafio de 70 minutos.
+Este repositório é de um participante do Programa de Estágio FullStore, que resolve sozinho um desafio de 60 minutos.
 A banca vai ler o histórico do git, os prompts e o `DECISOES.md` para entender como ele pensou. Siga estas regras:
 
 1. **Commits pequenos e coesos.** Uma ideia por commit, com a mensagem em português dizendo o que mudou e por quê.
